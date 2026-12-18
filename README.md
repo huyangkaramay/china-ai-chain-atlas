@@ -17,7 +17,10 @@
 - `.github/workflows/daily-check.yml`：GitHub Actions 每日定时跑检查，开 Issue 提醒更新。
 - 更新流程：信源变化 → 核原文 → 改 data/ 表格并注明日期来源 → commit。资讯选题从变更里出。
 
+## 地图
+配套空间「中国AI全产业链活地图」有可点击的中国地图：有数据的地点钉金色钉子（数字=当地条目数），点哪个地方只看那个地方的芯片/备案/智算中心，省级数据钉省会、写明城市的钉该城市，全国/全球条目单独按钮。地图可拖动缩放，打不开交互地图时自动换静态中国地图，钉子照样能点。本仓 data/ 表格与空间数据同步维护。
+
 ## 状态
-模板包已打包。公开仓需 sinan 在 github.com 手动建（建议名 `china-ai-chain-atlas`，Public，勾README）并在 Meta Muse AI 授权页勾选，之后推送上线。私有派单仓 muse-dispatch 不公开。
+已上线：https://github.com/huyangkaramay/china-ai-chain-atlas （Public）。
 
 数据核查时点：2026-12-19。来源见各 data 文件。
